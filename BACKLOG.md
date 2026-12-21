@@ -15,7 +15,7 @@ Updated 2026-11-22 (v0.10.0). MVP plan complete. Two stages, no bosses, coins an
 - 2026-11-19: v0.2.0 Pod and bosses. The pod (front, back, launch, call back, block, touch damage), Spread and Bounce, speed chips, shield cells, the Bass Tower, The Big Disc in three phases, Cruise, Standard and Arcade, five assists, a best score per level. Ship 40 px by default.
 - 2026-11-19: v0.1.0 Gray box. Stage 1 from data, auto-scroll, ship, rapid fire, charge beam, five enemy kinds as shapes, shield, beat gates and rewind, settings, 5 slots, Tester tools, start screen, icon, page and Game Shelf card.
 - 2026-11-19: day-one setup: `tools/new_game.py` (explore starter, the closest 2D base), kit 1.16.0, Godot 4.7.2, pillars and art style block in `CLAUDE.md`.
-- 2026-11-19: reviewed R-Type, wrote the MVP plan, this backlog and the draft brief (G4.8, G4.14).
+- 2026-11-19: reviewed a classic side-scrolling shooter, wrote the MVP plan, this backlog and the draft brief (G4.8, G4.14).
 
 ## Now
 
@@ -61,7 +61,7 @@ Updated 2026-11-22 (v0.10.0). MVP plan complete. Two stages, no bosses, coins an
 
 ## Decisions from BC
 
-- 2026-11-19, 1:36 PM: "a game like R-Type" (N19).
+- 2026-11-19, 1:36 PM: "a game like [a classic side-scrolling shooter]" (N19).
 - 2026-11-19, 2:33 PM: "start building a plan for an MVP release for the game in our backlog N19".
 - 2026-11-19: soft fail calm level, 2D pixel art, neon synthwave grid, plan kept in `ideas/n19/`.
 - 2026-11-19, 2:54 PM: "N19 name picks: N19 name: Sunset Static." From the name decision page.
